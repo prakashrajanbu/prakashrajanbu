@@ -1,236 +1,167 @@
-<!-- ======================= HEADER ======================= -->
+
+# Hi 👋, I'm Prakashraj A
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=12&text=Prakash%20Raj&fontSize=70&fontAlignY=35&animation=twinkling&desc=%20%7C%20Full%20Stack%20Developer%20%7C%20Building%20TipTopDrivers&descAlignY=55&descSize=22" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&text=Prakashraj%20A&fontSize=60&fontAlignY=35&animation=twinkling&desc=Full%20Stack%20Developer&descAlignY=55" width="100%">
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=800&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Flutter+Developer;Backend+Developer;Node.js+%7C+Express.js+%7C+FastAPI;Always+Learning+New+Technologies"/>
+</p>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://YOUR_PORTFOLIO">
-<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<p align="center">
+<a href="mailto:prakashraj0201@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+# 💫 About Me
 
-# 👋 Hi, I'm Prakash Raj
-
-### 🚀  @ TipTopDrivers
-
-I'm a passionate Full Stack Developer from India building scalable software and real-world products.
-
-### Currently Working On
-
-- 🚖 TipTopDrivers
-- 📱 Flutter Applications
-- ⚙️ Backend APIs
-- ☁️ Cloud Deployment
-- 📍 Google Maps Integration
-- 🤖 AI-powered Features
+- 💻 Full Stack Developer passionate about building scalable applications.
+- 🚀 Experienced in Flutter, Node.js, Express.js, and FastAPI.
+- 🗄️ Working with MongoDB, PostgreSQL, MySQL and Redis.
+- ☁️ Interested in backend architecture, cloud technologies and system design.
+- 🚖 Currently contributing to the TipTopDrivers platform.
+- 🌱 Continuously learning AI, Microservices, Kubernetes and System Design.
+- 🤝 Open to collaborating on innovative projects and open-source contributions.
 
 ---
 
-# 👨‍💻 About Me
-
-```yaml
-Name:
-    Prakash Raj
-
-Role:
-    
-
-Company:
-    TipTopDrivers
-
-Languages:
-    JavaScript
-    Python
-    Dart
-
-Backend:
-    Node.js
-    Express
-    FastAPI
-
-Frontend:
-    Flutter
-
-Database:
-    MongoDB
-    Redis
-
-Cloud:
-    Google Cloud
-    Cloudflare
-    Railway
-
-Currently Learning:
-    Kubernetes
-    AI Agents
-    System Design
-```
-
----
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-# 🚀 Tech Stack
+# 🛠 Tech Stack
 
 ## Languages
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript)
 ![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
+![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart)
+## Frontend
 
----
+![Flutter](https://img.shields.io/badge/Flutter-blue?style=for-the-badge&logo=flutter)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![NextJS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
 
-## Frameworks
+## Backend
 
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter)
-
+![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-
----
 
 ## Database
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+![Redis](https://img.shields.io/badge/Redis-red?style=for-the-badge&logo=redis)
 
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
+## Cloud & Tools
+
+![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge&logo=docker)
+![Railway](https://img.shields.io/badge/Railway-black?style=for-the-badge&logo=railway)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-blue?style=for-the-badge&logo=google-cloud)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
+![VSCode](https://img.shields.io/badge/VS_Code-blue?style=for-the-badge&logo=visualstudiocode)
+![Postman](https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman)
+![Figma](https://img.shields.io/badge/Figma-black?style=for-the-badge&logo=figma)
 
 ---
 
-## Cloud
-
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud)
-
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare)
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-
----
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-# 🚖 Featured Project
+# 🚖 Featured Projects
 
 ## TipTopDrivers
 
-A modern Driver Hiring & Booking Platform.
+TipTopDrivers is a comprehensive driver hiring and transportation management platform designed to simplify the connection between professional drivers, businesses, and customers.
+
+### Highlights
+
+- Driver Registration & KYC
+- Consumer Application
+- Admin Dashboard
+- Live GPS Tracking
+- Google Maps Integration
+- Booking Management
+- Referral System
+- Push Notifications
+- Secure Payout Workflow
+- Scalable Backend APIs
+
+**Tech**
+
+Flutter • Node.js • Express.js • MongoDB • Redis • Google Maps API • Firebase • Railway • Cloudflare R2 • REST APIs
+
+GitHub: *Coming Soon*
+
+Live: *Coming Soon*
+
+---
+
+## Gurukulam Corporate
+
+Gurukulam Corporate is a comprehensive business management platform that helps organizations streamline day-to-day operations through digital transformation.
 
 ### Features
 
-✅ Driver App
+- Employee Management
+- Workflow Automation
+- Business Reports
+- Document Management
+- Secure Authentication
+- Administrative Dashboard
 
-✅ Consumer App
+**Tech**
 
-✅ Admin Dashboard
+PHP • Laravel • HTML • CSS • JavaScript • Bootstrap • MySQL • Git
 
-✅ Google Maps
+GitHub: *Coming Soon*
 
-✅ Live Tracking
-
-✅ Driver Referral
-
-✅ KYC Verification
-
-✅ Push Notifications
-
-✅ AI Automation
+Live: *Coming Soon*
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+# 🌱 Currently Learning
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
+- Artificial Intelligence
+- System Design
+- Microservices
+- Kubernetes
+- Cloud Architecture
 
 ---
 
-# 📈 Contribution Graph
+# 📊 GitHub Analytics
 
-<p align="center">
+> Replace `YOUR_GITHUB_USERNAME` below with your GitHub username.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://github.com/YOUR_USERNAME/YOUR_USERNAME/blob/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophy
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&column=7"/>
-
-</p>
+```md
+https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME
+https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME
+https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME
+https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/blob/output/github-contribution-grid-snake-dark.svg
+https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight
+```
 
 ---
 
 # 📫 Connect With Me
 
-<p align="center">
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
+- 📍 Chennai, India
+- 💼 Full Stack Developer
+- 📧 prakashraj0201@gmail.com
+- 💻 GitHub: Coming Soon
+- 💼 LinkedIn: Coming Soon
+- 🌐 Portfolio: Coming Soon
 
 ---
 
 <p align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer"/>
-
 </p>

@@ -1,7 +1,7 @@
 <!-- ======================= HEADER ======================= -->
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=12&text=Prakash%20Raj&fontSize=70&fontAlignY=35&animation=twinkling&desc=Co-Founder%20%7C%20Full%20Stack%20Developer%20%7C%20Building%20TipTopDrivers&descAlignY=55&descSize=22" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=12&text=Prakash%20Raj&fontSize=70&fontAlignY=35&animation=twinkling&desc=%20%7C%20Full%20Stack%20Developer%20%7C%20Building%20TipTopDrivers&descAlignY=55&descSize=22" width="100%">
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 # 👋 Hi, I'm Prakash Raj
 
-### 🚀 Co-Founder @ TipTopDrivers
+### 🚀  @ TipTopDrivers
 
 I'm a passionate Full Stack Developer from India building scalable software and real-world products.
 
